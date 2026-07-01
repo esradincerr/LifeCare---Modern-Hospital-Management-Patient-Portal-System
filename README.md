@@ -9,7 +9,7 @@ The application features a modern glassmorphic UI, a bento-grid services layout,
 ## 🌟 Key Features
 
 ### 🖥️ Homepage & Navigation
-*   **Hero Video Banner:** Full-screen autoplaying background video (`hastane_tanitim_yazisiz_10sn.mp4`) with an elegant frosted-glass mask to optimize front-text readability.
+*   **Hero Video Banner:** Full-screen autoplaying background video (`hospital_promo.mp4`) with an elegant frosted-glass mask to optimize front-text readability.
 *   **Dynamic Scrollspy Navbar:** Smart header that transitions from transparent to frosted-white on scroll. Navigation links automatically light up in teal based on the current scroll position.
 *   **Bento Clinic Grid:** Uniformly-sized cards showcasing specialized clinics (Cardiology, Neurology, Pediatrics, Internal Medicine, Ophthalmology) with matching illustrations.
 

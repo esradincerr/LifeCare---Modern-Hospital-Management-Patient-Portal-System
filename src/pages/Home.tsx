@@ -61,7 +61,7 @@ export const Home: React.FC<HomeProps> = ({ onQuickBook, onNavigate }) => {
       title:       'İbni Sina Kampüsümüz Randevu Sistemi Aktif',
       subtitle:    'LifeCare Modern Sağlık Yerleşkeleri',
       description: 'En son teknoloji cihazlarla donanmış iki ayrı yerleşkemizden dilediğiniz gün ve saat için randevunuzu çevrimiçi kolayca alabilirsiniz.',
-      image:       '/foto1.jpg',
+      image:       '/carousel_1.jpg',
       accent:      'from-teal-600 to-emerald-600',
       badge:       '🏥 Yeni Hizmet',
       button1: { text: 'Randevu Al',    action: () => onQuickBook() },
@@ -71,7 +71,7 @@ export const Home: React.FC<HomeProps> = ({ onQuickBook, onNavigate }) => {
       title:       'da Vinci Robotik Cerrahi Sistemi Hizmete Girdi',
       subtitle:    'Hassas ve Yenilikçi Ameliyat Yöntemleri',
       description: 'Daha küçük kesi, daha az ağrı ve hızlı iyileşme süreci sağlayan robotik cerrahi yöntemi hakkında uzman hekimlerimizden bilgi alın.',
-      image:       '/foto2.webp',
+      image:       '/carousel_2.webp',
       accent:      'from-blue-600 to-indigo-600',
       badge:       '🤖 Teknoloji',
       button1: { text: 'Birimleri İncele', action: () => document.getElementById('services-section')?.scrollIntoView({ behavior: 'smooth' }) },
@@ -81,7 +81,7 @@ export const Home: React.FC<HomeProps> = ({ onQuickBook, onNavigate }) => {
       title:       'Cumartesi Günleri Poliklinik Hizmeti',
       subtitle:    'Esnek Saatlerle Sağlığınız Güvende',
       description: 'Dahiliye, Kardiyoloji ve Göz poliklinikleri hafta içi vakit bulamayanlar için Cumartesi 09:00–13:00 arasında hizmet vermektedir.',
-      image:       '/foto3.jpg',
+      image:       '/carousel_3.jpg',
       accent:      'from-purple-600 to-pink-600',
       badge:       '📅 Duyuru',
       button1: { text: 'Randevu Oluştur',  action: () => onQuickBook() },
@@ -158,7 +158,7 @@ export const Home: React.FC<HomeProps> = ({ onQuickBook, onNavigate }) => {
           playsInline
           preload="auto"
         >
-          <source src="/hastane_tanitim_yazisiz_10sn.mp4" type="video/mp4" />
+          <source src="/hospital_promo.mp4" type="video/mp4" />
         </video>
 
         {/* Clearer white mask for contrast and readability (more net/opaque video) */}
